@@ -1,0 +1,7 @@
+# Local outputs and temporary files
+*.html
+*_archive_urls.txt
+dns_watch_*.log
+*.log
+.env
+.DS_Store
